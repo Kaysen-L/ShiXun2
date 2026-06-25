@@ -1,0 +1,20 @@
+package com.lhh.pojo;
+
+import lombok.Data;
+
+@Data
+public class User {
+    private String name;
+    private Integer age;
+    private String sex;
+    private  String address;
+
+    public User() {
+    }
+    public User(String name, Integer age, String sex, String address) {
+        this.name = name;
+        this.age = age;
+        this.sex = sex;
+        this.address = address;
+    }
+}
