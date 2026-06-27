@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.lhh.mapper.ClubsMapper">
+
+    <resultMap id="BaseResultMap" type="com.lihaohui.pojo.Clubs">
+            <id property="clubId" column="club_id" />
+            <result property="clubName" column="club_name" />
+            <result property="presidentId" column="president_id" />
+            <result property="budget" column="budget" />
+            <result property="description" column="description" />
+    </resultMap>
+
+    <sql id="Base_Column_List">
+        club_id,club_name,president_id,budget,description
+    </sql>
+</mapper>
