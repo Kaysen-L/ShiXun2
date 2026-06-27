@@ -2,7 +2,7 @@
 <!DOCTYPE mapper
         PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
         "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
-<mapper namespace="com.lhh.mapper.FundApplicationsMapper">
+<mapper namespace="com.lihaohui.mapper.FundApplicationsMapper">
 
     <resultMap id="BaseResultMap" type="com.lihaohui.pojo.FundApplications">
             <id property="appId" column="app_id" />
